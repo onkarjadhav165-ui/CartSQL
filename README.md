@@ -8,6 +8,7 @@
 An end-to-end **Data Analytics & AI Engineering** project that transforms raw, messy e-commerce data into a clean **DuckDB SQL warehouse**, an interactive **executive KPI dashboard**, and a guarded **Text-to-SQL AI Copilot** evaluated against ground-truth SQL queries.
 
 ---
+🚀 **Live Demo:** [cartsql.streamlit.app](https://cartsql.streamlit.app)
 
 ## System Architecture
 
