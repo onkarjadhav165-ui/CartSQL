@@ -141,9 +141,4 @@ Current result: **6/6 passed (100% execution accuracy)**.
 
 ---
 
-## Roadmap
 
-- Add interactive dashboard filters (date range, city, category, payment method).
-- Upgrade Tab 2 to multi-turn chat (`st.chat_message` + `st.session_state`) with auto-generated charts.
-- Expand `evaluate_ai.py` with multi-hop joins, time-series comparisons, unanswerable questions, and guardrail tests, logging first-pass vs. self-corrected accuracy.
-- Add app screenshots below.
