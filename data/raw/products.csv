@@ -1,0 +1,51 @@
+product_id,product_name,category,cost_price,selling_price
+PROD_001,Wireless Earbuds (Standard),Electronics,1131.29,1435.28
+PROD_002,Wireless Earbuds (Pro),Electronics,2147.54,3490.03
+PROD_003,Smartwatch (Standard),Electronics,1539.91,2326.98
+PROD_004,Smartwatch (Pro),Electronics,772.25,1029.75
+PROD_005,USB-C Hub (Standard),Electronics,2982.98,-499.0
+PROD_006,USB-C Hub (Pro), electronics ,1151.95,2043.15
+PROD_007,Bluetooth Speaker (Standard), electronics ,238.29,390.57
+PROD_008,Bluetooth Speaker (Pro),Electronics,3120.13,5131.85
+PROD_009,Power Bank (Standard),Electronics,648.06,863.43
+PROD_010,Power Bank (Pro),Electronics,3038.5,5427.22
+PROD_011,Denim Jacket (Standard),Fashion,3270.03,5310.36
+PROD_012,Denim Jacket (Pro),Fashion,1599.61,2786.59
+PROD_013,Running Shoes (Standard), fashion ,944.95,1422.02
+PROD_014,Running Shoes (Pro),Fashion,1843.92,3113.55
+PROD_015,Cotton Kurta (Standard),Fashion,1088.53,1965.82
+PROD_016,Cotton Kurta (Pro),Fashion,310.42,395.08
+PROD_017,Backpack (Standard),Fashion,1416.31,2263.49
+PROD_018,Backpack (Pro),Fashion,464.21,783.64
+PROD_019,Sunglasses (Standard),Fashion,3035.86,5162.02
+PROD_020,Sunglasses (Pro),Fashion,1905.93,-120.0
+PROD_021,Air Fryer (Standard),Home & Kitchen,1009.26,1643.48
+PROD_022,Air Fryer (Pro),Home & Kitchen,2406.77,3996.31
+PROD_023,Coffee Maker (Standard),Home & Kitchen,2112.77,3418.09
+PROD_024,Coffee Maker (Pro),Home & Kitchen,1965.61,2469.73
+PROD_025,Ceramic Mug Set (Standard),Home & Kitchen,3189.98,5086.04
+PROD_026,Ceramic Mug Set (Pro),Home & Kitchen,1364.62,2506.34
+PROD_027,Desk Lamp (Standard),Home & Kitchen,752.78,1254.91
+PROD_028,Desk Lamp (Pro),Home & Kitchen,1203.43,2071.12
+PROD_029,Water Bottle (Standard),Home & Kitchen,2276.69,3635.61
+PROD_030,Water Bottle (Pro),Home & Kitchen,2365.86,3371.47
+PROD_031,Face Serum (Standard), beauty ,290.08,446.97
+PROD_032,Face Serum (Pro),Beauty,453.65,780.39
+PROD_033,Sunscreen SPF 50 (Standard),Beauty,2232.13,3158.75
+PROD_034,Sunscreen SPF 50 (Pro),Beauty,2646.72,4267.29
+PROD_035,Hair Dryer (Standard),Beauty,2638.59,4341.78
+PROD_036,Hair Dryer (Pro),Beauty,778.82,1339.19
+PROD_037,Beard Trimmer (Standard), beauty ,796.67,1247.93
+PROD_038,Beard Trimmer (Pro),Beauty,3447.44,6310.22
+PROD_039,Moisturizer (Standard),Beauty,2911.69,5102.94
+PROD_040,Moisturizer (Pro),Beauty,1562.73,2312.68
+PROD_041,Yoga Mat (Standard),Sports,2595.8,3505.29
+PROD_042,Yoga Mat (Pro),Sports,2978.05,3819.63
+PROD_043,Dumbbell Set (Standard),Sports,2904.45,3722.09
+PROD_044,Dumbbell Set (Pro),Sports,1771.57,2720.71
+PROD_045,Cricket Bat (Standard),Sports,3244.12,4509.97
+PROD_046,Cricket Bat (Pro),Sports,1487.23,2093.39
+PROD_047,Resistance Bands (Standard),Sports,1634.62,2326.51
+PROD_048,Resistance Bands (Pro),Sports,1460.61,2102.42
+PROD_049,Skipping Rope (Standard),Sports,3354.37,4388.92
+PROD_050,Skipping Rope (Pro),Sports,1367.63,2402.3
